@@ -7,7 +7,7 @@ const replySchema = Joi.object({
   ReplyMessage: Joi.string().trim().min(1).max(1000).required().messages({
     "string.empty": "Reply message is required.",
     "string.max": "Reply message cannot exceed 1000 characters.",
-    "any.required": "Reply message is required.",
+    "any.required": "Please enter a reply before submitting.",
   }),
 });
 

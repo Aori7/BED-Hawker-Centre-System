@@ -1,7 +1,6 @@
 /*
 npm test -- vendorMenuModel.test.js
  */
-// vendorMenuModel.test.js
 const vendorMenuModel = require("../models/vendorMenuModel");
 const sql = require("mssql");
 

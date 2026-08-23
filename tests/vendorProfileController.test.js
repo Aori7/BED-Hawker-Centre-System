@@ -1,7 +1,6 @@
 /*
 npm test -- vendorProfileController.test.js
 */
-// vendorProfileController.test.js
 const vendorProfileController = require("../controllers/vendorProfileController");
 const vendorProfileModel = require("../models/vendorProfileModel");
 

@@ -1,7 +1,6 @@
 /*
 npm test -- vendorProfileModel.test.js
 */
-// vendorProfileModel.test.js
 const vendorProfileModel = require("../models/vendorProfileModel");
 const sql = require("mssql");
 const bcrypt = require("bcrypt");
